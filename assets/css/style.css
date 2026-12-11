@@ -1,0 +1,557 @@
+/* ==========================================================================
+   assets/css/style.css
+   --------------------------------------------------------------------------
+   The project's own theme, loaded after Bootstrap.
+
+   Bootstrap gives us the grid, the components and the utility classes; this
+   file only sets the Northbridge colours, the typography and a few small
+   adjustments so the pages look like one product instead of a Bootstrap demo.
+
+   Colours (kept from the team's original front-end):
+     navy   #262b33   navbar
+     orange #c75b12   accent, buttons, active links
+     page   #f5f5f4   background
+   ========================================================================== */
+
+:root {
+    --nb-navy: #262b33;
+    --nb-navy-soft: #363c46;
+    --nb-accent: #c75b12;
+    --nb-accent-soft: #fdeee1;
+    --nb-bg: #f5f5f4;
+    --nb-surface: #ffffff;
+    --nb-text: #22262c;
+    --nb-muted: #6b7078;
+    --nb-border: #e5e5e3;
+    --nb-ok: #16794c;
+    --nb-warn: #a15c07;
+    --nb-danger: #b42318;
+
+    /* Tell Bootstrap to use our accent for primary buttons and links */
+    --bs-primary: #c75b12;
+    --bs-primary-rgb: 199, 91, 18;
+    --bs-link-color: #a54a0e;
+    --bs-link-hover-color: #8a3d0b;
+    /* Bootstrap 5.3 paints anchors with the RGB triple, so it needs setting too */
+    --bs-link-color-rgb: 165, 74, 14;
+    --bs-link-hover-color-rgb: 138, 61, 11;
+    --bs-body-bg: #f5f5f4;
+    --bs-body-color: #22262c;
+    --bs-border-color: #e5e5e3;
+}
+
+body {
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background-color: var(--nb-bg);
+    color: var(--nb-text);
+    font-size: 0.9375rem;
+}
+
+/* --------------------------------------------------------------------------
+   Navbar
+   -------------------------------------------------------------------------- */
+.app-navbar {
+    background-color: var(--nb-navy);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.app-navbar .navbar-brand {
+    color: #fff;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+}
+
+.brand-mark {
+    display: grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
+    background-color: var(--nb-accent);
+    color: #fff;
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+.brand-mark-lg {
+    width: 46px;
+    height: 46px;
+    border-radius: 12px;
+    font-size: 1.35rem;
+}
+
+.brand-title {
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+.brand-sub {
+    font-size: 0.7rem;
+    font-weight: 400;
+    color: #a9b0ba;
+    letter-spacing: 0.02em;
+}
+
+.app-navbar .nav-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    color: #d5d9df;
+    font-weight: 500;
+    border-radius: 0.5rem;
+    padding: 0.45rem 0.75rem;
+}
+
+.app-navbar .nav-link:hover {
+    color: #fff;
+    background-color: var(--nb-navy-soft);
+}
+
+.app-navbar .nav-link.active {
+    color: #fff;
+    background-color: var(--nb-accent);
+}
+
+.icon {
+    width: 1.05em;
+    height: 1.05em;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    flex: none;
+}
+
+/* Bootstrap and Tailwind both define a class called .collapse: Bootstrap's is
+   the collapsible navbar wrapper, Tailwind's is "visibility: collapse".
+   Tailwind's stylesheet is generated in the browser and therefore comes last,
+   which would hide the menu on desktop. This rule (two classes, so higher
+   specificity) keeps the navbar visible; Bootstrap's own display:none still
+   hides it on small screens until the burger button is pressed. */
+.app-navbar .navbar-collapse {
+    visibility: visible;
+}
+
+.avatar-sm {
+    display: grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background-color: var(--nb-navy-soft);
+    color: #fff;
+    font-size: 0.75rem;
+    font-weight: 600;
+    flex: none;
+}
+
+.avatar-sm-light {
+    background-color: var(--nb-accent-soft);
+    color: var(--nb-accent);
+}
+
+.admin-name {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #fff;
+}
+
+.admin-role {
+    font-size: 0.7rem;
+    color: #a9b0ba;
+}
+
+/* --------------------------------------------------------------------------
+   Page furniture
+   -------------------------------------------------------------------------- */
+.page-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+.breadcrumb {
+    --bs-breadcrumb-divider-color: #a3a8b0;
+    font-size: 0.8rem;
+    margin-bottom: 0.75rem;
+}
+
+.card {
+    border-color: var(--nb-border);
+    border-radius: 0.85rem;
+    box-shadow: 0 1px 2px rgba(38, 43, 51, 0.04);
+}
+
+.card-header {
+    border-bottom-color: var(--nb-border);
+    border-top-left-radius: 0.85rem !important;
+    border-top-right-radius: 0.85rem !important;
+    padding: 0.9rem 1.1rem;
+}
+
+.stat-card .card-body {
+    padding: 1rem 1.1rem;
+}
+
+.stat-icon {
+    display: grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 0.7rem;
+    background-color: var(--nb-accent-soft);
+    color: var(--nb-accent);
+    font-size: 1.1rem;
+    flex: none;
+}
+
+.stat-icon-ok {
+    background-color: #e3f4ea;
+    color: var(--nb-ok);
+}
+
+.stat-icon-warn {
+    background-color: #fdf1dc;
+    color: var(--nb-warn);
+}
+
+.stat-icon-neutral {
+    background-color: #eceef1;
+    color: var(--nb-navy-soft);
+}
+
+.stat-value {
+    font-size: 1.4rem;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.stat-label {
+    font-size: 0.75rem;
+    color: var(--nb-muted);
+}
+
+/* --------------------------------------------------------------------------
+   Table
+   -------------------------------------------------------------------------- */
+.table-card {
+    overflow: hidden;
+}
+
+.table > :not(caption) > * > * {
+    padding: 0.75rem 1rem;
+}
+
+.table thead th {
+    background-color: #fafafa;
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--nb-muted);
+    white-space: nowrap;
+    border-bottom: 1px solid var(--nb-border);
+}
+
+.table tbody tr:hover {
+    background-color: #fbfaf9;
+}
+
+.sort-link {
+    color: inherit;
+    text-decoration: none;
+}
+
+.sort-link:hover {
+    color: var(--nb-accent);
+}
+
+.sort-arrow {
+    font-size: 0.6rem;
+}
+
+.student-name {
+    font-weight: 600;
+    color: var(--nb-text);
+    text-decoration: none;
+}
+
+.student-name:hover {
+    color: var(--nb-accent);
+    text-decoration: underline;
+}
+
+.class-pill {
+    display: inline-block;
+    padding: 0.15rem 0.55rem;
+    border-radius: 0.4rem;
+    background-color: #eceef1;
+    color: var(--nb-navy-soft);
+    font-size: 0.78rem;
+    font-weight: 600;
+}
+
+.skill-badge {
+    background-color: var(--nb-accent-soft);
+    color: #8a3d0b;
+    font-weight: 600;
+}
+
+.gpa-bar {
+    height: 5px;
+    width: 90px;
+    margin-top: 0.3rem;
+}
+
+.gpa-bar .progress-bar {
+    background-color: var(--nb-accent);
+}
+
+/* --------------------------------------------------------------------------
+   Buttons and forms
+   -------------------------------------------------------------------------- */
+.btn-primary {
+    --bs-btn-bg: #c75b12;
+    --bs-btn-border-color: #c75b12;
+    --bs-btn-hover-bg: #ad4e0d;
+    --bs-btn-hover-border-color: #ad4e0d;
+    --bs-btn-active-bg: #973f08;
+    --bs-btn-active-border-color: #973f08;
+    --bs-btn-disabled-bg: #d9a173;
+    --bs-btn-disabled-border-color: #d9a173;
+    --bs-btn-color: #fff;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-active-color: #fff;
+}
+
+.btn-outline-primary {
+    --bs-btn-color: #a54a0e;
+    --bs-btn-border-color: #e0b79a;
+    --bs-btn-hover-bg: #c75b12;
+    --bs-btn-hover-border-color: #c75b12;
+    --bs-btn-active-bg: #ad4e0d;
+    --bs-btn-active-border-color: #ad4e0d;
+}
+
+.btn {
+    border-radius: 0.55rem;
+    font-weight: 500;
+}
+
+.btn-dark {
+    --bs-btn-bg: var(--nb-navy);
+    --bs-btn-border-color: var(--nb-navy);
+    --bs-btn-hover-bg: var(--nb-navy-soft);
+    --bs-btn-hover-border-color: var(--nb-navy-soft);
+}
+
+.form-control,
+.form-select {
+    border-radius: 0.55rem;
+    border-color: #dcdcda;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--nb-accent);
+    box-shadow: 0 0 0 0.2rem rgba(199, 91, 18, 0.15);
+}
+
+.form-label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #3b4048;
+    margin-bottom: 0.35rem;
+}
+
+.req {
+    color: var(--nb-danger);
+}
+
+/* Checkbox lists on the student form */
+.check-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.15rem;
+    max-height: 19rem;
+    overflow-y: auto;
+    padding: 0.35rem;
+    border: 1px solid var(--nb-border);
+    border-radius: 0.55rem;
+    background-color: #fff;
+    /* Fade the last row so it is obvious the box scrolls instead of looking
+       like a rendering mistake. */
+    -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 16px), transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 calc(100% - 16px), transparent 100%);
+}
+
+.check-grid .form-check {
+    margin: 0;
+    padding: 0.3rem 0.4rem 0.3rem 2rem;
+    border-radius: 0.4rem;
+}
+
+.check-grid .form-check:hover {
+    background-color: #faf7f4;
+}
+
+.check-grid .form-check-label {
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+
+/* Bootstrap paints every valid/invalid field green or red once the form has
+   been validated. On a checkbox *group* that is misleading (one green box says
+   nothing about the group), so the group keeps neutral boxes and shows a single
+   message instead. */
+.was-validated .check-grid .form-check-input:valid,
+.was-validated .check-grid .form-check-input:invalid {
+    border-color: #dcdcda;
+    background-image: none;
+}
+
+.check-grid.is-invalid-group {
+    outline: 1px solid var(--nb-danger);
+    outline-offset: 3px;
+    border-radius: 0.4rem;
+}
+
+/* --------------------------------------------------------------------------
+   Footer and accessibility
+   -------------------------------------------------------------------------- */
+.app-footer {
+    border-top: 1px solid var(--nb-border);
+    color: var(--nb-muted);
+    font-size: 0.78rem;
+    margin-top: 2rem;
+}
+
+.skip-link {
+    position: absolute;
+    top: 0.5rem;
+    left: 0.5rem;
+    z-index: 1080;
+    background: #fff;
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.4rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid var(--nb-accent);
+    outline-offset: 2px;
+}
+
+/* --------------------------------------------------------------------------
+   Login page
+   -------------------------------------------------------------------------- */
+.login-page {
+    background-color: var(--nb-bg);
+}
+
+.login-wrap {
+    display: grid;
+    grid-template-columns: 1.05fr 1fr;
+    min-height: 100vh;
+}
+
+.login-brand {
+    background-color: var(--nb-navy);
+    color: #cfd4db;
+    padding: 3rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.login-brand-title {
+    font-size: 2rem;
+    line-height: 1.2;
+    font-weight: 700;
+    color: #fff;
+    margin: 1.25rem 0 0.75rem;
+    max-width: 22ch;
+    letter-spacing: -0.02em;
+}
+
+.login-brand-text {
+    color: #b3b9c2;
+    max-width: 34ch;
+    margin-bottom: 1.5rem;
+}
+
+.login-points {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 0.6rem;
+    font-size: 0.9rem;
+}
+
+.login-points li::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: var(--nb-accent);
+    margin-right: 0.6rem;
+    vertical-align: middle;
+}
+
+.login-brand-foot {
+    font-size: 0.75rem;
+    color: #8f96a1;
+    margin: 2rem 0 0;
+}
+
+.login-form-side {
+    display: grid;
+    place-items: center;
+    padding: 2rem 1.25rem;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 420px;
+    background-color: var(--nb-surface);
+    border: 1px solid var(--nb-border);
+    border-radius: 1rem;
+    padding: 2rem;
+    box-shadow: 0 10px 30px rgba(38, 43, 51, 0.07);
+}
+
+.demo-hint {
+    background-color: var(--nb-accent-soft);
+    border: 1px dashed #e8b58c;
+    border-radius: 0.6rem;
+    padding: 0.75rem 0.9rem;
+    font-size: 0.82rem;
+    color: #7a3a0a;
+}
+
+@media (max-width: 991.98px) {
+    .login-wrap {
+        grid-template-columns: 1fr;
+    }
+
+    .login-brand {
+        display: none;
+    }
+}
+
+/* Respect users who ask for less motion */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
