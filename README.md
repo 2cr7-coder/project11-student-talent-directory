@@ -12,6 +12,30 @@ interactivity. The back-end is **PHP 8 with PDO** talking to a **MySQL** databas
 
 ---
 
+## Team and ownership
+
+| Owner | Part | Files |
+|---|---|---|
+| Ahmed Nader | Data and back-end | `sql/schema.sql`, `config/db.php`, `includes/students.php`, `README.md`, `docs/` |
+| Abdelrahman Atia | Interface | `index.php`, `includes/header.php`, `includes/footer.php`, `assets/css/style.css` |
+| Youssef Hazem | Front-end behaviour | `profile.php`, `includes/student_form.php`, `assets/js/app.js` |
+| Ismail Walid | Login and CRUD | `login.php`, `logout.php`, `includes/auth.php`, `add.php`, `edit.php`, `delete.php`, `includes/functions.php`, `clubs.php`, `skills.php` |
+
+Every file has exactly one owner and no file is shared. `assets/vendor/` and `docs/screenshots/` are not owned by anyone. The same map is in `docs/OWNERSHIP.md`, and `CONTRIBUTORS.md` lists each person's files.
+
+---
+
+## How to run
+
+1. Put the folder in XAMPP's `htdocs`: `C:\xampp\htdocs\project11-student-talent-directory`.
+2. Start Apache and MySQL, then import `sql/schema.sql` into MySQL (phpMyAdmin -> Import). The file creates the database and the demo data itself.
+3. Open `login.php` in the browser: <http://localhost/project11-student-talent-directory/login.php>.
+4. Sign in with the demo account: `admin@northbridge.edu` / `demo1234`.
+
+The longer setup notes, including how to change the admin password, are in section 2.
+
+---
+
 ## 1. What you need
 
 | Requirement | Notes |

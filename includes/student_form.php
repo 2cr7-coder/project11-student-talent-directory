@@ -1,5 +1,9 @@
 <?php
 /**
+ * @file includes/student_form.php
+ * @author Youssef Hazem
+ * @part The add/edit student form, shared by add.php and edit.php.
+ *
  * includes/student_form.php
  * ---------------------------------------------------------------------------
  * The add/edit form, written once and reused by add.php and edit.php.

@@ -1,5 +1,9 @@
 <?php
 /**
+ * @file clubs.php
+ * @author Ismail Walid
+ * @part Manages the master list of clubs.
+ *
  * clubs.php - manage the master list of clubs
  * ---------------------------------------------------------------------------
  * Same pattern as skills.php: the student form reads this list, so a club is

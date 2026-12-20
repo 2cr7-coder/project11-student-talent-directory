@@ -1,5 +1,9 @@
 <?php
 /**
+ * @file edit.php
+ * @author Ismail Walid
+ * @part Updates an existing student record.
+ *
  * edit.php - update an existing student (the "U" of CRUD)
  * ---------------------------------------------------------------------------
  * GET  edit.php?id=4 : loads the row, pre-ticks the skills and clubs, shows the form

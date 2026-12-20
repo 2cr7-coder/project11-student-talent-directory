@@ -1,5 +1,9 @@
 <?php
 /**
+ * @file profile.php
+ * @author Youssef Hazem
+ * @part One student profile: the Tailwind card with talent, skill tags and clubs.
+ *
  * profile.php - one student profile
  * ---------------------------------------------------------------------------
  * This is the page the rubric asks for: a profile card built with Tailwind CSS

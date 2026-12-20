@@ -1,5 +1,9 @@
 <?php
 /**
+ * @file index.php
+ * @author Abdelrahman Atia
+ * @part Admin dashboard: searchable, filterable and sortable table of students.
+ *
  * index.php - the admin dashboard
  * ---------------------------------------------------------------------------
  * The interactive table of records:

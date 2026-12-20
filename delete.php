@@ -1,5 +1,9 @@
 <?php
 /**
+ * @file delete.php
+ * @author Ismail Walid
+ * @part Deletes a student record (POST only, CSRF checked).
+ *
  * delete.php - remove a student (the "D" of CRUD)
  * ---------------------------------------------------------------------------
  * This file only answers POST requests. That matters: a GET request can be

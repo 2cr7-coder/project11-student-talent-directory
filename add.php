@@ -1,5 +1,9 @@
 <?php
 /**
+ * @file add.php
+ * @author Ismail Walid
+ * @part Creates a new student record.
+ *
  * add.php - create a new student (the "C" of CRUD)
  * ---------------------------------------------------------------------------
  * GET  : shows an empty form

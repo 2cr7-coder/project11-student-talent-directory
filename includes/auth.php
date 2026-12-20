@@ -1,5 +1,9 @@
 <?php
 /**
+ * @file includes/auth.php
+ * @author Ismail Walid
+ * @part Session handling, require_login() and the login and logout functions.
+ *
  * includes/auth.php
  * ---------------------------------------------------------------------------
  * Session handling and the admin login check.

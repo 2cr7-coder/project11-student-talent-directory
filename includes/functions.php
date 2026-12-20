@@ -1,5 +1,9 @@
 <?php
 /**
+ * @file includes/functions.php
+ * @author Ismail Walid
+ * @part Shared helpers: escaping, redirects, flash messages, CSRF and query building.
+ *
  * includes/functions.php
  * ---------------------------------------------------------------------------
  * Small helpers used by every page:

@@ -1,5 +1,9 @@
 <?php
 /**
+ * @file config/db.php
+ * @author Ahmed Nader
+ * @part MySQL connection settings and the shared PDO connection.
+ *
  * config/db.php
  * ---------------------------------------------------------------------------
  * The only place in the project that knows how to talk to MySQL.

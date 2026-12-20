@@ -1,5 +1,9 @@
 <?php
 /**
+ * @file skills.php
+ * @author Ismail Walid
+ * @part Manages the master list of skills.
+ *
  * skills.php - manage the master list of skills
  * ---------------------------------------------------------------------------
  * The directory needs a controlled vocabulary: the add/edit student form shows

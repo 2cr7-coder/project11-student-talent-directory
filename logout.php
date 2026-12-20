@@ -1,5 +1,9 @@
 <?php
 /**
+ * @file logout.php
+ * @author Ismail Walid
+ * @part Ends the admin session (POST only, CSRF checked).
+ *
  * logout.php
  * ---------------------------------------------------------------------------
  * Ends the admin session. It only accepts POST requests that carry a valid

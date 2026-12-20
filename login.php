@@ -1,5 +1,9 @@
 <?php
 /**
+ * @file login.php
+ * @author Ismail Walid
+ * @part Admin sign-in form and the password check.
+ *
  * login.php
  * ---------------------------------------------------------------------------
  * The admin sign-in screen. It is the only page that does not call

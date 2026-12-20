@@ -1,6 +1,10 @@
 /* ==========================================================================
    assets/js/app.js
    --------------------------------------------------------------------------
+   @file assets/js/app.js
+   @author Youssef Hazem
+   @part Front-end behaviour: form validation, live search, delete modal and counters.
+
    All of the project's JavaScript lives here. It is loaded at the end of the
    page, after the HTML, so every element it looks for already exists.
 

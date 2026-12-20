@@ -1,5 +1,9 @@
 <?php
 /**
+ * @file includes/footer.php
+ * @author Abdelrahman Atia
+ * @part Closes the page and loads the JavaScript at the end of the body.
+ *
  * includes/footer.php - closes the document opened by includes/header.php
  * and loads the JavaScript at the end of the page so the HTML paints first.
  */
